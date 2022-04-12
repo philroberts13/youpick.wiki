@@ -1,5 +1,11 @@
 # Lists
 
+### **Create**
+* As a logged in user, I want to be able to create a list 
+
+Acceptance Criteria:
+- [ ] As a logged in user, I can click the create list link in the navbar and create a list
+
 ### **Read**
 * As a user, I want to be able navigate to a page that displays all of the lists I have created. 
 
@@ -8,13 +14,7 @@ Acceptance Criteria:
 - [ ] The lists are easy to see and tell apart from one another
 - [ ] Clicking on each list includes a link to that list's single resource page (/lists/:id)
 
-### **Create**
-* As a logged in user, I want to be able to create a list 
-
-Acceptance Criteria:
-- [ ] As a logged in user, I can click the create list link in the navbar and create a list
-
-### **Edit**
+### **Update**
 * As a logged in user, I want to be able to edit my list
 
 Acceptance Criteria:
@@ -48,7 +48,7 @@ Acceptance Criteria:
 - [ ] As a logged in user, I can make updates to my ideas
 - [ ] As a logged in user, after making changes to my idea I can see those changes rendered
 
-###**Delete**
+### **Delete**
 * As a logged in user, I want to be able to delete an idea from my list
 
 Acceptance Criteria:
